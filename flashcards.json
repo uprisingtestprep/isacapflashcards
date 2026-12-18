@@ -1,0 +1,2502 @@
+[
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "How is simple payback calculated?",
+  "back": "Investment divided by net annual savings."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "How is simple ROI calculated?",
+  "back": "Net annual benefit divided by the investment, usually shown as a percentage."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "What is net present value?",
+  "back": "The sum of discounted future cash flows minus the initial investment."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "What is internal rate of return?",
+  "back": "The discount rate at which NPV equals zero."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "When should a project be rejected on IRR?",
+  "back": "When the IRR is below the company's hurdle rate."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "What is a benefit-cost ratio?",
+  "back": "Present value of benefits divided by present value of costs. Above 1 is acceptable."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "What is life-cycle cost?",
+  "back": "Acquisition, installation, operation, maintenance, training, upgrade and disposal costs over the whole life."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "What is MARR?",
+  "back": "The minimum attractive rate of return, or hurdle rate, that a project must beat."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "Which AACE estimate class suits feasibility screening?",
+  "back": "Class 5 (or Class 4), the lowest levels of project definition."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "What is a sunk cost?",
+  "back": "A cost already spent that cannot be recovered and is ignored in the decision."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "What does sensitivity analysis show?",
+  "back": "How the result changes when key assumptions such as savings or cost are varied."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "Why include a do-nothing option?",
+  "back": "It is the baseline against which benefits are measured."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "What belongs in a preliminary scope statement?",
+  "back": "Objectives, boundaries, deliverables, assumptions and exclusions."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "What is a scope exclusion?",
+  "back": "A statement of work that is explicitly not included in the project."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "How should intangible benefits be reported?",
+  "back": "Separately and qualitatively, without invented dollar values."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "Which option wins when two projects are mutually exclusive?",
+  "back": "The one with the higher NPV, not necessarily the higher IRR."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "What is a weakness of simple payback?",
+  "back": "It ignores the time value of money and cash flows after payback."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "When is a SCADA system a better fit than a DCS?",
+  "back": "When assets are geographically dispersed and communications are limited."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "When is a DCS a better fit than a PLC?",
+  "back": "For large continuous processes with many loops, redundancy and integrated operations."
+ },
+ {
+  "domain": "feas_scope_cost_benefit",
+  "front": "What is a mandatory requirement filter in alternative selection?",
+  "back": "Options that fail a mandatory requirement are screened out before cost and benefit ranking."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Simple payback period",
+  "back": "Investment divided by annual net savings. It shows how fast the cost is recovered but ignores later cash flows and the time value of money."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Net present value (NPV)",
+  "back": "The sum of discounted cash flows minus the initial investment. A positive NPV at the required return supports accepting the project."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Internal rate of return (IRR)",
+  "back": "The discount rate at which a project's NPV equals zero. It is compared with the hurdle rate."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Hurdle rate",
+  "back": "The minimum acceptable rate of return for a project, set by the organization from its cost of capital and risk."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Life-cycle cost",
+  "back": "The total cost of owning a system over its service life, including purchase, installation, operation, maintenance, spares, and disposal."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Benefit/cost ratio",
+  "back": "Discounted benefits divided by discounted costs. A value above 1.0 means benefits exceed costs."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Profitability index",
+  "back": "Present value of future cash flows divided by the initial investment. Above 1.0 corresponds to a positive NPV."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "AACE Class 5 estimate",
+  "back": "Concept screening estimate with 0 to 2 percent project definition and the widest accuracy range, used early in a feasibility study."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "AACE Class 4 estimate",
+  "back": "Study or feasibility estimate with about 1 to 15 percent project definition."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "AACE Class 3 estimate",
+  "back": "Budget authorization or control estimate, with about 10 to 40 percent project definition."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "AACE Class 1 estimate",
+  "back": "Check or bid estimate with the highest maturity of definition and the narrowest accuracy range."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Six-tenths rule",
+  "back": "A scaling method: cost of new = cost of known x (new capacity / known capacity) raised to the power 0.6."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Sunk cost",
+  "back": "Money already spent that cannot be recovered. It is left out of the go or no-go calculation."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Sensitivity analysis",
+  "back": "Changing one assumption at a time to see how much the result, such as NPV, responds."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Scenario analysis",
+  "back": "Evaluating best, likely, and worst cases using consistent sets of assumptions."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Make or buy decision",
+  "back": "A choice between building a capability in house or purchasing it from an outside integrator or supplier, based on skills, cost, risk, and need."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Intangible benefit",
+  "back": "A real benefit that is difficult to express in dollars, such as better reputation or operator morale."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "DCS versus PLC at feasibility",
+  "back": "A DCS suits large integrated continuous processes. A PLC suits discrete or smaller machine control."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "SCADA in a preliminary strategy",
+  "back": "Supervisory control and data acquisition, used to monitor and control geographically spread assets through remote terminal units."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Programmable automation controller (PAC)",
+  "back": "A controller that combines PLC logic with motion, process, and data functions on an open platform."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Expected monetary value (EMV)",
+  "back": "The probability of a risk event multiplied by its dollar impact."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Do-nothing baseline",
+  "back": "The cost and risk of continuing with the current system, used as the reference for judging the benefit of each automation alternative."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Break-even volume",
+  "back": "Fixed annual cost divided by the savings per unit. Above that volume the project saves money."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Nominal versus real discount rate",
+  "back": "A nominal rate includes expected inflation and is used with nominal cash flows. A real rate excludes it and goes with real cash flows."
+ },
+ {
+  "domain": "feas_technical_justification",
+  "front": "Technology readiness",
+  "back": "A measure of how mature a technology is. Immature technology adds delivery risk and cost to a feasibility study."
+ },
+ {
+  "domain": "feas_stakeholder_conceptual",
+  "front": "What is a stakeholder?",
+  "back": "Any person or group that is affected by the project or can affect its outcome."
+ },
+ {
+  "domain": "feas_stakeholder_conceptual",
+  "front": "Power/interest grid: high power, low interest",
+  "back": "Keep satisfied with focused updates and consult on key decisions."
+ },
+ {
+  "domain": "feas_stakeholder_conceptual",
+  "front": "Power/interest grid: high power, high interest",
+  "back": "Manage closely and involve in decisions."
+ },
+ {
+  "domain": "feas_stakeholder_conceptual",
+  "front": "Power/interest grid: low power, high interest",
+  "back": "Keep informed and use as a source of operating knowledge."
+ },
+ {
+  "domain": "feas_stakeholder_conceptual",
+  "front": "RACI: how many Accountable per item?",
+  "back": "One, so there is a single owner of the decision."
+ },
+ {
+  "domain": "feas_stakeholder_conceptual",
+  "front": "What does a conceptual summary contain?",
+  "back": "Scope, business drivers, options, preliminary cost and benefit, risks, schedule and a recommendation."
+ },
+ {
+  "domain": "feas_stakeholder_conceptual",
+  "front": "Who is the conceptual summary written for?",
+  "back": "Decision makers such as managers and the sponsor, in plain language."
+ },
+ {
+  "domain": "feas_stakeholder_conceptual",
+  "front": "Why include a do nothing option?",
+  "back": "It gives a baseline for comparing the other options."
+ },
+ {
+  "domain": "feas_stakeholder_conceptual",
+  "front": "AACE estimate class at the lowest project definition",
+  "back": "Class 5, with the widest accuracy range."
+ },
+ {
+  "domain": "feas_stakeholder_conceptual",
+  "front": "Simple payback formula",
+  "back": "Project cost divided by annual savings."
+ },
+ {
+  "domain": "feas_stakeholder_conceptual",
+  "front": "What is a stage gate?",
+  "back": "A decision point that releases approval and funds one phase at a time."
+ },
+ {
+  "domain": "feas_stakeholder_conceptual",
+  "front": "Constraint vs assumption",
+  "back": "A constraint is a fixed limit. An assumption is believed true but not confirmed."
+ },
+ {
+  "domain": "feas_stakeholder_conceptual",
+  "front": "What does stakeholder sign-off show?",
+  "back": "Agreement with the stated scope and approach as a basis for further work."
+ },
+ {
+  "domain": "feas_stakeholder_conceptual",
+  "front": "Why engage unions and operators early?",
+  "back": "To hear concerns, reduce resistance and follow agreements."
+ },
+ {
+  "domain": "feas_stakeholder_conceptual",
+  "front": "Which phase owns the conceptual summary?",
+  "back": "Feasibility, not Design."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "What does URS stand for?",
+  "back": "User requirements specification: the document stating what the users need the system to do."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "Functional vs non-functional requirement",
+  "back": "Functional says what the system does. Non-functional says how well it does it, such as availability or response time."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "What is traceability in requirements?",
+  "back": "Linking each requirement to its design element and test so nothing is missed or untested."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "What does 'shall' signal in a specification?",
+  "back": "A mandatory requirement. 'Should' is a recommendation and 'may' is optional."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "Name four verification methods",
+  "back": "Inspection, analysis, demonstration and test."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "What is a requirements baseline?",
+  "back": "An approved version used as the reference point. Changes after it go through change control."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "Process narrative vs control philosophy",
+  "back": "The narrative describes how the process works. The philosophy describes how the control system will run it."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "What does an alarm philosophy define?",
+  "back": "Alarm definitions, priorities, classification, response and performance targets, following ISA-18.2."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "What is a constraint?",
+  "back": "A fixed condition that limits design choices, such as existing 24 VDC wiring or an area classification."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "What is gold plating?",
+  "back": "Adding features that nobody asked for, which adds cost and risk."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "What does MoSCoW mean?",
+  "back": "Must have, should have, could have and will not have this time. A prioritization method."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "Calculate allowed downtime at 99.9 percent availability per year",
+  "back": "0.1 percent of 8,760 hours, which is about 8.76 hours."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "Which standard covers enterprise to control integration?",
+  "back": "ISA-95."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "Which standard covers batch control models?",
+  "back": "ISA-88, including recipes, units and phases."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "What is a fit-gap analysis?",
+  "back": "A comparison of requirements with a product to find what it meets directly and where gaps remain."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "RFI vs RFP",
+  "back": "An RFI gathers general information. An RFP asks for a detailed proposal against stated requirements."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "What is requirements volatility?",
+  "back": "The tendency of requirements to change, which raises risk and needs change control."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "Verification vs validation",
+  "back": "Verification asks if it was built to specification. Validation asks if it meets the real user need."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "Why involve maintenance staff early?",
+  "back": "They know the practical needs for diagnostics, access and spares that others may miss."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "What is a phased cutover?",
+  "back": "Moving a plant to the new system one unit at a time with a tested fallback to limit risk."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "What does 21 CFR Part 11 add to a URS?",
+  "back": "Requirements for controlled electronic records, audit trails and electronic signatures."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "Which deliverable belongs to Definition: basis of design or loop diagram?",
+  "back": "The basis of design. Loop diagrams are detailed design outputs."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "What does a cause and effect chart show?",
+  "back": "Which process conditions trigger which protective actions."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "What is span of control in operations?",
+  "back": "The number of loops or units one operator can supervise, which shapes consoles and areas."
+ },
+ {
+  "domain": "def_requirements_strategy",
+  "front": "Why list assumptions?",
+  "back": "So they can be checked later and the plan revisited if one proves false."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "What is a basis of design?",
+  "back": "The Definition phase document that records design criteria, philosophies, standards, architecture and assumptions for later design work."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "Which lifecycle phase produces the basis of design?",
+  "back": "Definition."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "What is a URS?",
+  "back": "A user requirements specification, which states what the users need the automation system to do."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "Functional vs non-functional requirement?",
+  "back": "A functional requirement states a behavior the system performs. A non-functional requirement states a quality such as availability or response time."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "What does a control philosophy describe?",
+  "back": "The intended control strategy, operating modes, interlocks and operator actions of the process, at a conceptual level."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "What does a process narrative describe?",
+  "back": "How the process works in words: equipment, normal operation and key upsets."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "What is a requirements traceability matrix?",
+  "back": "A table linking each requirement to its source, its design elements and its test cases."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "What is an assumption in a basis of design?",
+  "back": "A condition taken as true without proof, such as stable raw material quality."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "Assumption versus constraint in a basis of design",
+  "back": "An assumption is believed true for planning but not yet verified, such as stable raw material quality, so it must be confirmed or tracked as a risk. A constraint is a fixed limit, such as a shutdown window."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "How do you size I/O with 25 percent spare?",
+  "back": "Multiply the counted points by 1.25 when spare is defined on top of the count."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "What is the annual downtime at 99.9 percent availability?",
+  "back": "About 8.76 hours per 8,760 hour year."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "Which standard addresses alarm management lifecycle?",
+  "back": "ISA-18.2, with EEMUA 191 as a related guide."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "Which standard addresses HMI design?",
+  "back": "ISA-101."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "Which standard family addresses industrial cybersecurity zones and conduits?",
+  "back": "ISA/IEC 62443."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "Which standard addresses safety instrumented systems in the process industry?",
+  "back": "IEC 61511 (ISA-84)."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "What is a hot standby controller?",
+  "back": "A synchronized backup that runs in parallel and takes over quickly if the primary fails."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "What does a budgetary estimate imply?",
+  "back": "Limited scope definition and a wide accuracy range, used before detailed design."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "What is contingency?",
+  "back": "An allowance added to the base estimate for uncertainty in defined scope."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "What is an open issue list?",
+  "back": "A record of questions that have no decision yet and need an owner and a date."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "What is the role of change control after baseline?",
+  "back": "To evaluate and approve changes to scope, cost and schedule before the baseline is revised."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "What is intrinsic safety?",
+  "back": "A protection method that limits electrical and thermal energy below the level that can ignite a hazardous atmosphere."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "What does fail-safe valve action mean?",
+  "back": "On loss of air or signal the valve moves to the position that puts the process in a safe state."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "What does FIC stand for in ISA-5.1?",
+  "back": "Flow indicating controller."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "Why list exclusions in the scope?",
+  "back": "To prevent misunderstandings about work that is not included."
+ },
+ {
+  "domain": "def_basis_of_design",
+  "front": "What is a measurable acceptance criterion?",
+  "back": "A statement with a quantity or condition that can be verified by test, such as reach any display in three selections or fewer."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Class 4 study estimate in AACE terms",
+  "back": "Study or feasibility estimate, about 1 to 15 percent of definition, used to screen options and set early funding."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "AACE Class 2 estimate",
+  "back": "Control or bid-level estimate, about 30 to 75 percent of definition, built from detailed take-offs."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Estimate contingency",
+  "back": "An allowance added for uncertainty in the defined scope; it shrinks as design definition grows."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Discounted payback period",
+  "back": "The time to recover the investment using discounted cash flows, so it is longer than simple payback."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Simple ROI",
+  "back": "Annual net gain divided by investment."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Benefit cost ratio",
+  "back": "Present value of benefits divided by present value of costs; a ratio above 1 supports the project."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Escalation in a cost estimate",
+  "back": "An allowance for price increases between the estimate date and the time of purchase or construction."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Order of magnitude estimate",
+  "back": "A rough early estimate with a very wide accuracy range, used to decide whether to study a project further."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Present value formula",
+  "back": "PV = future value / (1 + r) to the power n."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Contingency",
+  "back": "Funds for unforeseen costs within the defined scope. It is not for added scope or inflation."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Escalation",
+  "back": "The allowance for price rises between the estimate date and the time of purchase."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Allowance versus contingency",
+  "back": "An allowance covers a known item that is not yet defined. Contingency covers unknown events."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Management reserve",
+  "back": "Funds held by management above contingency for unplanned work outside the defined scope."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Parametric estimate",
+  "back": "An estimate that applies a unit cost from past projects, such as cost per I/O point."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Cost per I/O point method",
+  "back": "A rough estimating approach that multiplies the I/O count by a historical installed cost per point."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Capital versus operating expense",
+  "back": "Lasting asset purchases are capital. Recurring fees such as subscriptions are operating."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Total installed cost",
+  "back": "Equipment plus installation labor, materials, engineering, commissioning and indirect costs for the system."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Cost performance index (CPI)",
+  "back": "Earned value divided by actual cost. Below 1 means over budget."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Straight-line depreciation",
+  "back": "(Cost minus salvage value) divided by useful life."
+ },
+ {
+  "domain": "def_cost_estimates",
+  "front": "Weakness of simple payback",
+  "back": "It ignores the time value of money and cash flows after the payback point."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What is the risk reduction factor?",
+  "back": "RRF = 1 / PFDavg. A PFDavg of 0.001 gives an RRF of 1,000."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What PFDavg range is SIL 1, low demand?",
+  "back": "From 10^-2 up to below 10^-1."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What PFDavg range is SIL 3, low demand?",
+  "back": "From 10^-4 up to below 10^-3."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What is a LOPA mitigated event frequency?",
+  "back": "The initiating event frequency multiplied by the PFD of each independent protection layer."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What does HAZOP use to find deviations?",
+  "back": "Guide words such as NO, MORE and LESS applied to process parameters at each node."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What is the difference between IEC 61508 and IEC 61511?",
+  "back": "61508 is the generic functional safety standard; 61511 applies it to process-industry safety instrumented systems."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What is the US equivalent of IEC 61511?",
+  "back": "ANSI/ISA-84.00.01."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What does 2oo3 voting offer?",
+  "back": "Tolerance of one failed channel with neither a spurious trip nor a loss of protection."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What is the simplified PFDavg equation for 1oo1?",
+  "back": "PFDavg = lambda_DU x TI / 2."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What does Class I Division 1 mean?",
+  "back": "Ignitable gas or vapor can be present in normal operation."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What does Zone 0 mean?",
+  "back": "An explosive gas atmosphere is present continuously or for long periods."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What is an explosion-proof enclosure?",
+  "back": "An enclosure that contains an internal explosion and prevents it from igniting the surrounding atmosphere."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What does an IP66 rating mean?",
+  "back": "Dust-tight and protected against powerful water jets."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What are zones and conduits?",
+  "back": "Zones group assets with shared security needs; conduits are the communication paths between zones."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What is SL-T in IEC 62443?",
+  "back": "The target security level assigned to a zone from the risk assessment."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What is defense in depth?",
+  "back": "Layering several independent security measures so one failure does not expose the system."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What is the ISA-18.2 alarm flood threshold?",
+  "back": "More than 10 alarms in 10 minutes for one operator."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "How often must an OSHA PSM process hazard analysis be revalidated?",
+  "back": "At least every five years."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What does 21 CFR Part 11 cover?",
+  "back": "Electronic records and electronic signatures in FDA-regulated work."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What is NFPA 70E used for?",
+  "back": "Electrical safety in the workplace, including arc flash hazard analysis."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What does an SRS define for each SIF?",
+  "back": "Functions, safe state, SIL, response time and proof test intervals."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What is diagnostic coverage?",
+  "back": "The fraction of dangerous failures that automatic diagnostics detect."
+ },
+ {
+  "domain": "des_safety_security_compliance",
+  "front": "What qualifies as an independent protection layer?",
+  "back": "A layer that is independent, specific, dependable and auditable, such as a tested relief valve."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "ISA-5.1 tag LAH-204",
+  "back": "Level alarm high on loop 204."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "ISA-5.1 tag FIC-101",
+  "back": "Flow indicating controller on loop 101."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "Why do FE, FT, FIC and FV in one loop share a number?",
+  "back": "The loop number identifies the instruments of one measurement and control loop."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "ISA-20",
+  "back": "The specification forms (instrument data sheets) for process measurement and control instruments."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "Control valve Cv",
+  "back": "US gallons per minute of 60 degrees F water that flow through the valve with a 1 psi pressure drop."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "Liquid valve sizing formula",
+  "back": "Cv = Q x sqrt(SG / dP), with Q in gpm and dP in psi."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "Equal percentage valve characteristic",
+  "back": "Equal changes in travel produce equal percentage changes in flow, which suits large changes in pressure drop."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "Choosing a valve fail position",
+  "back": "Pick the position that puts the process in its safest state on loss of air or signal."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "Flow from a DP transmitter",
+  "back": "Flow is proportional to the square root of differential pressure, so 25 percent DP means 50 percent flow."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "Turndown ratio",
+  "back": "The ratio of maximum to minimum measurable flow within stated accuracy."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "Which flowmeter needs a conductive liquid?",
+  "back": "The magnetic flowmeter."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "Which meter gives mass flow and density directly?",
+  "back": "The Coriolis meter."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "Pt100",
+  "back": "A platinum RTD with 100 ohms resistance at 0 degrees C."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "Why does a thermocouple need cold junction compensation?",
+  "back": "The output depends on the difference between hot and reference junction, so the terminal temperature must be measured."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "NEMA 4X",
+  "back": "A watertight, corrosion-resistant enclosure suited to outdoor and washdown service."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "IP65",
+  "back": "Dust tight (6) and protected against water jets (5)."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "Class I, Division 1",
+  "back": "Ignitable concentrations of flammable gas or vapor exist under normal operating conditions."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "Zone 0, Zone 1, Zone 2",
+  "back": "Gas present continuously (0), likely in normal operation (1), unlikely and brief (2)."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "Intrinsic safety",
+  "back": "Limiting circuit energy below the level that can ignite the atmosphere."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "Flameproof (explosion-proof) enclosure",
+  "back": "It withstands an internal explosion and cools escaping gases."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "HART",
+  "back": "A digital signal superimposed on the 4 to 20 mA loop by frequency shift keying."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "Maximum 4 to 20 mA loop resistance",
+  "back": "(Supply voltage minus minimum transmitter voltage) / 0.020 A. For 24 V and 10.5 V this is 675 ohms."
+ },
+ {
+  "domain": "des_standards_specs",
+  "front": "Relief valve set pressure",
+  "back": "At or below the maximum allowable working pressure of the protected vessel."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "What is the maximum length of a twisted-pair Ethernet segment?",
+  "back": "100 m between a device and the nearest switch or hub, at all common speeds."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "What is the default TCP port for Modbus TCP?",
+  "back": "Port 502."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "What is the default port for OPC UA?",
+  "back": "TCP 4840."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "How many slave addresses can a Modbus RTU network use?",
+  "back": "Addresses 1 to 247. Address 0 is reserved for broadcast."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "How fast is a FOUNDATION Fieldbus H1 segment?",
+  "back": "31.25 kbit/s on a bus-powered twisted pair."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "What is PROFIBUS PA used for?",
+  "back": "Process instrumentation, including hazardous areas, with power and data on the same pair at 31.25 kbit/s."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "How does HART send digital data on a 4-20 mA loop?",
+  "back": "A small FSK signal (1200 Hz and 2200 Hz tones) is added to the loop current at 1200 bps and averages to zero."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "What is the termination rule for RS-485?",
+  "back": "Terminate both ends of the trunk, usually with 120 ohms, and nowhere else."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "Why is fiber used near drives and between buildings?",
+  "back": "It is immune to electromagnetic interference, isolates ends electrically and runs much farther than copper."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "Single-mode versus multimode fiber?",
+  "back": "Single-mode covers kilometers and long links; multimode serves shorter runs, typically hundreds of meters."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "What is the main weakness of a star topology?",
+  "back": "The central switch is a single point of failure for every connected device."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "What does RSTP do in a ring?",
+  "back": "It blocks one path to prevent loops and unblocks it after a link fails, with a brief recovery time."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "What does PRP provide?",
+  "back": "Zero-recovery-time redundancy by sending each frame over two independent LANs."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "What does a VLAN do?",
+  "back": "It splits one physical switch into separate logical networks, each with its own broadcast domain (IEEE 802.1Q)."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "How many usable hosts does a /24 subnet have?",
+  "back": "254, after reserving the network and broadcast addresses."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "What does IGMP snooping do?",
+  "back": "It limits multicast traffic, such as EtherNet/IP I/O, to ports that have requested it."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "What is the difference between PROFINET RT and IRT?",
+  "back": "RT prioritizes frames; IRT adds a scheduled, time-slotted cycle for very low jitter in motion control."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "How does MQTT move data?",
+  "back": "Clients publish to topics on a broker, and subscribers receive messages for the topics they request."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "What do MQTT QoS 0, 1 and 2 mean?",
+  "back": "QoS 0: at most once. QoS 1: at least once. QoS 2: exactly once."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "What is report by exception?",
+  "back": "A value is sent only when it changes by more than a set deadband, saving bandwidth."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "How is a 4-20 mA signal scaled to engineering units?",
+  "back": "Value = low + ((mA - 4) / 16) x span."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "Why is latency more important than bandwidth for control loops?",
+  "back": "Updates must arrive on time with little jitter, or loop stability suffers."
+ },
+ {
+  "domain": "des_data_networks",
+  "front": "Which ISA-95 level holds MES systems?",
+  "back": "Level 3, manufacturing operations management."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "What is a functional description?",
+  "back": "A document that explains in plain language how the automation system will operate, including modes, sequences, interlocks, alarms and failure states."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "In which CAP lifecycle phase is the functional description written?",
+  "back": "System Design, after the basis of design has been approved in Definition."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "What is a functional design specification?",
+  "back": "A document describing how the system will meet the user requirements, including control functions, interfaces and operating modes."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "What is a cause and effect matrix?",
+  "back": "A chart showing which causes (inputs, alarms) trigger which effects (outputs, trips) in the control or safety logic."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "What is a permissive?",
+  "back": "A condition that must be true before an action or the next step is allowed, such as purge complete before ignition."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "What is an interlock?",
+  "back": "Logic that prevents or forces an action based on conditions, to protect equipment, people or the process."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "Which ISA standard defines batch states such as hold and restart?",
+  "back": "ISA-88, the batch control standard."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "What are entry criteria for a formal test?",
+  "back": "Conditions needed before testing starts, such as approved procedures, calibrated equipment and a frozen software version."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "What are exit criteria for a test phase?",
+  "back": "Results needed to close testing, such as critical tests passed, deviations approved and open items agreed."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "What does a well written test case contain?",
+  "back": "Objective, prerequisites, numbered steps, expected result, actual result and a pass or fail decision with signature."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "Why use calibrated test equipment in FAT?",
+  "back": "Results are only trustworthy when reference instruments are traceable to a known standard."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "How do you convert 12 mA on a 4 to 20 mA input scaled 0 to 200 degrees C?",
+  "back": "(12 minus 4) divided by 16, times 200, gives 100 degrees C."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "What is regression testing?",
+  "back": "Repeating selected earlier tests after a change to confirm existing functions still work."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "What is integration testing?",
+  "back": "Testing the interaction of already tested parts, such as controllers, networks and the HMI, together."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "How should a deviation found at test be handled?",
+  "back": "Record it, decide through change control whether the document or the logic is right, correct it and retest."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "Why test the complete safety function in a SIS?",
+  "back": "A failure in the sensor, logic solver or final element can block the safety action, so the entire loop must be shown to work."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "What is the difference between functional and non-functional requirements?",
+  "back": "Functional requirements say what the system does. Non-functional ones say how well, such as response time or availability."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "Why freeze software before FAT?",
+  "back": "So results apply to a known controlled version and later changes go through change control and retesting."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "Why specify fail states for valves and outputs in the functional description?",
+  "back": "So design, programming and testing agree on the safe response when power or signal is lost."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "Why write testing requirements during design?",
+  "back": "Test needs shape the design, test cases are ready early, and unclear or untestable requirements are found while changes are cheap."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "What is the benefit of reusing test cases for FAT and SAT?",
+  "back": "Results are comparable and traceable, and effort is lower since cases are written once."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "What does a simulation based FAT test provide?",
+  "back": "Safe testing of logic with simulated I/O and process models before the system reaches the plant."
+ },
+ {
+  "domain": "des_functional_testreq",
+  "front": "What does the V-model pair with the functional description?",
+  "back": "System and acceptance testing, which verify behavior against that description."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "ISA-5.1 tag letters FIC",
+  "back": "F flow, I indicating, C controlling, so a flow indicating controller."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "ISA-5.4",
+  "back": "The standard for instrument loop diagrams."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "ISA-5.2",
+  "back": "The standard for binary logic diagrams for process operations."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "What a loop diagram shows",
+  "back": "One control loop from field device through junction boxes to the system, with wires and terminals."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "What a P&ID shows",
+  "back": "Process equipment, piping, major valves and instruments with their control relationships, not terminal wiring."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "4-20 mA through a 250 ohm resistor",
+  "back": "Gives 1 to 5 V, so 12 mA reads 3 V."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "Maximum loop resistance rule",
+  "back": "(Supply voltage - minimum transmitter voltage) / 0.020 A, for example (24 - 10.5) / 0.02 = 675 ohm."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "NEC conduit fill limits",
+  "back": "53 percent for one conductor, 31 percent for two and 40 percent for more than two."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "Color usually used for intrinsically safe wiring",
+  "back": "Light blue, kept separate from non-intrinsically safe circuits."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "Where to ground a signal cable shield",
+  "back": "At one end only, usually the control system end, to avoid ground loops."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "Segregating signal and power cables",
+  "back": "Use separate trays or barriers and cross at right angles to limit induced noise."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "Cable schedule contents",
+  "back": "Cable tag, from and to, type, conductor count, length and routing."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "I/O list purpose",
+  "back": "Lists every point with tag, signal type, range and location to size cards, cabinets and spares."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "Converting watts to BTU per hour",
+  "back": "Multiply watts by 3.41, so 600 W is about 2,046 BTU/h."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "Instrument loop sheet contents",
+  "back": "Shows every device, terminal, cable and junction box in one loop from field to controller, used for wiring checks."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "Instrument hook-up drawing",
+  "back": "Shows how an instrument connects to the process, including valves, tubing and fittings."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "Drawing status IFC",
+  "back": "Issued for Construction: approved for installation work to proceed."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "As-built drawings",
+  "back": "Drawings updated after construction to show what was actually installed."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "Why use a 3-wire RTD connection",
+  "back": "It lets the transmitter compensate for lead wire resistance."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "Entity concept for intrinsically safe loops",
+  "back": "Device Vmax and Imax must be at or above the barrier Voc and Isc, and capacitance and inductance must stay within the barrier limits."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "Safety requirements specification (SRS)",
+  "back": "Defines each safety function, its inputs, outputs, safe state and performance, as required by IEC 61511."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "Cause-and-effect matrix",
+  "back": "Maps initiating causes to the actions they trigger, and serves as a basis for logic and testing."
+ },
+ {
+  "domain": "des_detailed_docs",
+  "front": "When to plan O&M manuals",
+  "back": "During design, by listing required manuals and vendor submittals in the document register."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "ISA-101",
+  "back": "Standard for human machine interfaces in process automation systems."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "High-performance HMI color rule",
+  "back": "Gray backgrounds for normal state, with color reserved for abnormal conditions."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "HMI navigation levels",
+  "back": "Level 1 overview, level 2 unit control, level 3 equipment detail, level 4 support and diagnostics."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "HMI style guide",
+  "back": "Defines colors, fonts, symbols, object behavior and layout so displays stay consistent."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "ISA-101 lifecycle order",
+  "back": "Philosophy, style guide, toolkit, design, implementation, operation, maintenance."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "Redundant coding in HMIs",
+  "back": "Using shape or text with color so color-vision deficiencies do not hide information."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "Faceplate",
+  "back": "A pop-up showing PV, SP, output and mode for a point, with operator controls."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "Swinging door compression",
+  "back": "Historian method that stores only points needed to rebuild the signal within a set deviation."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "Historian sampling rule",
+  "back": "Sample at least twice as fast as the fastest signal component to avoid aliasing."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "Why synchronize clocks?",
+  "back": "Accurate timestamps keep sequence of events correct across devices."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "Time-weighted average",
+  "back": "Average that weights each stored value by how long it applied, needed for compressed data."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "Historian vs relational database",
+  "back": "Historians store time-series values efficiently. Relational databases hold structured records and relations."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "SQL AVG with WHERE",
+  "back": "SELECT AVG(col) FROM table WHERE condition returns the mean for matching rows."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "SQL GROUP BY",
+  "back": "Groups rows so aggregates like COUNT or SUM are calculated per group."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "WHERE vs HAVING",
+  "back": "WHERE filters rows before grouping. HAVING filters groups after aggregation."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "Primary key",
+  "back": "A column or set of columns whose values uniquely identify each row."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "SQL injection defense",
+  "back": "Parameterized queries and input validation."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "ALCOA",
+  "back": "Attributable, legible, contemporaneous, original, accurate."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "Store-and-forward",
+  "back": "A collector buffers data during a link outage and sends it when the link returns."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "Scaling 4 to 20 mA",
+  "back": "Value = low + (mA - 4) / 16 x span."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "Bad data quality display",
+  "back": "Displays should mark stale or bad values clearly so operators do not trust them."
+ },
+ {
+  "domain": "dev_hmi_database",
+  "front": "Alarm rate guidance",
+  "back": "About one alarm per operator per 10 minutes is manageable on average."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Integral windup",
+  "back": "The growth of the integral term while the controller output is saturated, causing overshoot when the error reverses. Anti-windup logic limits or freezes the integral."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Which PID term removes steady-state offset?",
+  "back": "Integral action, which accumulates the error until it reaches zero."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Why is derivative action usually avoided on noisy flow loops?",
+  "back": "It amplifies measurement noise and makes the output jitter, while fast flow loops gain little from it."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Ziegler-Nichols closed-loop PI settings",
+  "back": "Kp = 0.45 x Ku and Ti = Pu / 1.2, where Ku is ultimate gain and Pu is ultimate period."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Ziegler-Nichols closed-loop PID settings",
+  "back": "Kp = 0.6 x Ku, Ti = Pu / 2 and Td = Pu / 8."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Cascade control",
+  "back": "Two nested loops in which the primary controller output is the setpoint of a faster secondary loop that rejects disturbances early."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Feedforward control",
+  "back": "Control that uses a measured disturbance to adjust the output before the process variable is affected."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Ratio control",
+  "back": "A scheme that sets the setpoint of one flow as a fixed multiple of a second, uncontrolled flow."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Bumpless transfer",
+  "back": "A feature that initializes the controller so switching modes does not step the output."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Direct versus reverse action",
+  "back": "Direct action raises the output when the measurement rises. Reverse action lowers the output when the measurement rises."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "PLC scan cycle order",
+  "back": "Read inputs, execute the program, update outputs, then run housekeeping and communications."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Watchdog timer in a PLC",
+  "back": "A timer that faults the CPU if the scan exceeds the set limit, driving outputs to a defined state."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Which IEC 61131-3 language models steps and transitions?",
+  "back": "Sequential Function Chart (SFC)."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Which IEC 61131-3 language was deprecated in the 2013 edition?",
+  "back": "Instruction List (IL)."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Function versus function block",
+  "back": "A function returns a result with no stored state. A function block keeps instance data between calls."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Seal-in (latching) circuit",
+  "back": "A circuit where the output contact in parallel with the start button holds the coil on until a stop opens it."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Permissive versus interlock",
+  "back": "A permissive must be satisfied to allow a start. An interlock stops or blocks equipment when a condition occurs."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "First-out alarm",
+  "back": "Logic that captures the first alarm of a sequence so operators can identify the initiating event."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Forcing an I/O point",
+  "back": "Overriding the real field signal in the controller. It can mask hazards, so it needs approval, tracking and removal."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "ISA-88 procedural hierarchy",
+  "back": "Procedure, unit procedure, operation and phase, with the phase at the lowest level."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "ISA-88 physical model, lowest level",
+  "back": "The control module, which groups a basic device such as a valve with its control logic."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Open-loop step test results",
+  "back": "Process gain, time constant and dead time, used to compute tuning."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Lambda tuning",
+  "back": "A method where lambda is the chosen closed-loop time constant, and integral time is set to the process time constant."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Why simulate logic before FAT?",
+  "back": "To find logic and sequence errors early and safely, without risk to equipment or product."
+ },
+ {
+  "domain": "dev_control_programming",
+  "front": "Purpose of version control for control projects",
+  "back": "It records who changed what and why, and allows earlier versions to be compared or restored."
+ },
+ {
+  "domain": "dev_comms_safety_security",
+  "front": "Modbus TCP port",
+  "back": "TCP port 502 is the registered port for Modbus TCP."
+ },
+ {
+  "domain": "dev_comms_safety_security",
+  "front": "EtherNet/IP ports",
+  "back": "TCP 44818 for explicit messaging, and UDP 2222 for implicit (I/O) messaging."
+ },
+ {
+  "domain": "dev_comms_safety_security",
+  "front": "OPC UA default port",
+  "back": "TCP 4840 for the opc.tcp binary endpoint."
+ },
+ {
+  "domain": "dev_comms_safety_security",
+  "front": "MQTT ports",
+  "back": "1883 for unencrypted MQTT and 8883 for MQTT over TLS."
+ },
+ {
+  "domain": "dev_comms_safety_security",
+  "front": "Modbus RTU error check",
+  "back": "A 16-bit CRC is appended to each frame. Modbus ASCII uses an LRC."
+ },
+ {
+  "domain": "dev_comms_safety_security",
+  "front": "32-bit value in Modbus",
+  "back": "It uses two consecutive 16-bit registers, and word order must match between device and master."
+ },
+ {
+  "domain": "dev_comms_safety_security",
+  "front": "Modbus register address offset",
+  "back": "Holding register 40101 in traditional notation is address 100 in a zero-based request."
+ },
+ {
+  "domain": "dev_comms_safety_security",
+  "front": "RS-485 termination",
+  "back": "120 ohm resistors at the two ends of the trunk, not at every device."
+ },
+ {
+  "domain": "dev_comms_safety_security",
+  "front": "Serial transmit time",
+  "back": "Bits per character (often 11) times the number of characters, divided by the baud rate."
+ },
+ {
+  "domain": "dev_comms_safety_security",
+  "front": "Deadband on a tag",
+  "back": "A value is reported only when it changes by more than the set percent of span, which reduces traffic."
+ },
+ {
+  "domain": "dev_comms_safety_security",
+  "front": "OPC UA SignAndEncrypt",
+  "back": "The security mode that gives message signing and encryption using certificates."
+ },
+ {
+  "domain": "dev_comms_safety_security",
+  "front": "Classic OPC limitation",
+  "back": "It relies on COM and DCOM with dynamic ports, so it is hard to pass through firewalls. OPC UA replaced it."
+ },
+ {
+  "domain": "dev_comms_safety_security",
+  "front": "Safety bypass management",
+  "back": "Bypasses are authorized, time-limited, alarmed or indicated, logged, and checked at removal."
+ },
+ {
+  "domain": "dev_comms_safety_security",
+  "front": "SIS independence",
+  "back": "The safety system is kept separate from the BPCS in logic solver, sensors, and final elements as far as practical."
+ },
+ {
+  "domain": "dev_comms_safety_security",
+  "front": "Role-based access control",
+  "back": "Rights are granted by job function under least privilege, so no account has more access than its duties need."
+ },
+ {
+  "domain": "dev_comms_safety_security",
+  "front": "Application whitelisting",
+  "back": "Only approved executables can run on a workstation, which suits fixed-function control systems."
+ },
+ {
+  "domain": "dev_comms_safety_security",
+  "front": "Security level 2 (SL 2)",
+  "back": "Protection against intentional violation using simple means, low resources, generic skills, and low motivation."
+ },
+ {
+  "domain": "dev_comms_safety_security",
+  "front": "SIL 2 and SIL 3 PFDavg",
+  "back": "SIL 2 is 10^-3 to below 10^-2 and SIL 3 is 10^-4 to below 10^-3 in low demand mode."
+ },
+ {
+  "domain": "dev_reviews_fat",
+  "front": "What is a factory acceptance test?",
+  "back": "A documented test at the vendor's facility, done in Development, that checks the system against its specification before shipment."
+ },
+ {
+  "domain": "dev_reviews_fat",
+  "front": "Which phase owns FAT?",
+  "back": "Development."
+ },
+ {
+  "domain": "dev_reviews_fat",
+  "front": "Which phase owns SAT?",
+  "back": "Deployment."
+ },
+ {
+  "domain": "dev_reviews_fat",
+  "front": "What is a test plan?",
+  "back": "A document that defines scope, environment, roles, schedule, entry and exit criteria and deviation handling for testing."
+ },
+ {
+  "domain": "dev_reviews_fat",
+  "front": "What is a deviation?",
+  "back": "A result or condition that differs from the approved specification, which is logged and resolved."
+ },
+ {
+  "domain": "dev_reviews_fat",
+  "front": "What is a regression test?",
+  "back": "A retest of functions that may be affected by a change to confirm that nothing else broke."
+ },
+ {
+  "domain": "dev_reviews_fat",
+  "front": "What is a traceability matrix used for in testing?",
+  "back": "To link each requirement to the test case that verifies it and the result."
+ },
+ {
+  "domain": "dev_reviews_fat",
+  "front": "What is a test readiness review?",
+  "back": "A check that software, hardware, procedures and test equipment are ready before testing starts."
+ },
+ {
+  "domain": "dev_reviews_fat",
+  "front": "What is a configuration freeze?",
+  "back": "A point where the software version is locked so the tested version is known."
+ },
+ {
+  "domain": "dev_reviews_fat",
+  "front": "What is fault injection testing?",
+  "back": "Testing the response of a system to failures, such as a lost link, by causing them deliberately."
+ },
+ {
+  "domain": "dev_reviews_fat",
+  "front": "Why use I/O simulators in FAT?",
+  "back": "To test logic, graphics and alarms with signals before the field devices exist."
+ },
+ {
+  "domain": "dev_reviews_fat",
+  "front": "What is an exit criterion?",
+  "back": "An objective condition set in advance that must be met to complete testing."
+ },
+ {
+  "domain": "dev_reviews_fat",
+  "front": "What should a test record contain?",
+  "back": "Test case number, date, tester, actual result and pass or fail."
+ },
+ {
+  "domain": "dev_reviews_fat",
+  "front": "Why is test equipment calibrated?",
+  "back": "So results are credible and traceable to a standard."
+ },
+ {
+  "domain": "dev_reviews_fat",
+  "front": "What is a peer review checklist for code?",
+  "back": "A list of items such as naming, comments, safety logic and error handling that reviewers check."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "4-20 mA conversion",
+  "back": "Percent of span = (mA - 4) / 16. At 12 mA the signal is 50 percent, at 8 mA 25 percent, and at 16 mA 75 percent."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Live zero",
+  "back": "A signal range whose zero is a nonzero value (4 mA), so a reading of 0 mA shows a fault such as a wire break."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Loop check",
+  "back": "An end-to-end test of each signal path from field device to control system display, confirming tag, scaling, and direction."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "As-found data",
+  "back": "Instrument readings recorded before any adjustment during calibration."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "As-left data",
+  "back": "Instrument readings recorded after adjustment, showing the final calibrated condition."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Calibration test points",
+  "back": "Normally 0, 25, 50, 75, and 100 percent of span, upscale and downscale, to show accuracy and hysteresis."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Test accuracy ratio",
+  "back": "The reference standard should be at least 4 times more accurate than the instrument under test (4:1)."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Shield grounding",
+  "back": "An analog cable shield is normally grounded at one end only, usually at the control room end, to avoid ground loops."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Megohmmeter test",
+  "back": "Measures insulation resistance. Field electronics are disconnected before testing."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Fall-of-potential method",
+  "back": "A test that measures the resistance of an earth electrode to remote earth using probes in the soil."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Valve stroke test",
+  "back": "Checks valve travel at 0, 50, and 100 percent against the command and confirms the fail position."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Air-to-open valve",
+  "back": "Air pressure opens it and a spring closes it, so it fails closed on loss of air."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Site acceptance test (SAT)",
+  "back": "A test at the installed site, with real wiring, utilities, and process connections, confirming the system works as specified."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Punch list",
+  "back": "A list of incomplete or defective items found at inspection, with a category showing which must be closed before start-up."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Punch list items after inspection",
+  "back": "A list of minor incomplete or defective items to be fixed after inspection, tracked until closed."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Loop power calculation",
+  "back": "Maximum loop resistance = (supply voltage - transmitter minimum voltage) / 0.020 A."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "HART loop resistance",
+  "back": "A loop resistance of about 230 to 1,100 ohms is needed for HART communication, normally met with a 250 ohm resistor."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "ANSI thermocouple color code",
+  "back": "Red is the negative conductor in ANSI thermocouple wire."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "3-wire RTD",
+  "back": "The third wire lets the transmitter compensate for lead wire resistance."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Copper Ethernet permanent link",
+  "back": "A maximum of 90 m for the permanent link, within a 100 m channel including patch cords."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Fiber link test",
+  "back": "An optical power meter and source measure insertion loss, compared with the link loss budget."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Square-root extraction",
+  "back": "For DP flow, flow percent equals the square root of DP percent. 25 percent DP is 50 percent flow."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Cable segregation",
+  "back": "Power and signal cables are kept apart and cross at 90 degrees to limit noise coupling."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Red-line markup",
+  "back": "Field markup of drawings recording changes made during installation, later made into as-built drawings."
+ },
+ {
+  "domain": "dep_inspection_sat",
+  "front": "Deviation log",
+  "back": "A record of failed or out-of-specification test results and how each was resolved, retested, or accepted."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "What is a proof test?",
+  "back": "A periodic test that reveals dangerous undetected failures in a safety function so it can be restored to its designed state."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "SIL 2 PFDavg range (low demand)",
+  "back": "10^-3 up to but not including 10^-2."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "SIL 1 PFDavg range (low demand)",
+  "back": "10^-2 up to but not including 10^-1."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "SIL 3 PFDavg range (low demand)",
+  "back": "10^-4 up to but not including 10^-3."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "Simple 1oo1 PFDavg formula",
+  "back": "Approximately lambda_DU x TI / 2, where TI is the proof test interval."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "Effect of shortening proof test interval",
+  "back": "PFDavg falls roughly in proportion for a simple 1oo1 function."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "What does a full loop trip test cover?",
+  "back": "Sensor, logic solver and final element, with the safe state and response time verified."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "What is a partial stroke test?",
+  "back": "A valve test through a small part of its travel that finds some failures without a full process stop."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "What is a bypass management rule?",
+  "back": "Authorize, alarm, time-limit, document and verify restoration of any safety bypass."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "Why is forcing an input not a complete test?",
+  "back": "It skips the field device, wiring and calibration."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "What does a PSSR confirm?",
+  "back": "That construction matches the design and that safety, operating and maintenance procedures are ready before hazardous materials are introduced."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "What does 2oo3 voting mean?",
+  "back": "Two of three channels must agree before the function trips."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "What is the aim of a zone separation test?",
+  "back": "To confirm traffic crosses only through defined conduits and is blocked elsewhere."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "SL-T vs SL-A",
+  "back": "Target security level from risk assessment versus the achieved level shown by evidence on the installed system."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "What is a default credential test?",
+  "back": "Checking that manufacturer passwords have been changed on devices and systems."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "Why use caution with active scans on control networks?",
+  "back": "Fragile devices can fail or restart when they receive unexpected traffic."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "Where should the safety logic key switch be left?",
+  "back": "In RUN, with the key removed and under controlled access."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "Why test a backup restoration?",
+  "back": "A backup is only useful if it can be restored to a working system."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "Why is time sync important for security?",
+  "back": "It lets events from many devices be correlated by time stamp."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "What does the FSA judge?",
+  "back": "Whether the safety systems meet requirements and are fit to operate, based on evidence from the lifecycle."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "Loop check value at 12 mA on 4-20 mA",
+  "back": "50 percent of span."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "Why test each channel of a redundant sensor pair?",
+  "back": "Redundancy can hide a dangerous failure in one channel."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "What follows a failed SAT test?",
+  "back": "Record the failure, find the cause, correct it, and retest."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "Why separate the SIS network from the business network?",
+  "back": "To lower the chance that a cyber event reaches or defeats the safety functions."
+ },
+ {
+  "domain": "dep_safety_security_tests",
+  "front": "What triggers a retest after SAT?",
+  "back": "A change to hardware, software, configuration or network made through management of change."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "How is a 4-20 mA signal converted to percent?",
+  "back": "Percent = (mA - 4) / 16 x 100. For example, 12 mA is 50 percent."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What is the loop current at 25 percent of range?",
+  "back": "8 mA."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What is the purpose of a loop check?",
+  "back": "To verify wiring, signal range, scaling and direction from the field device to the control system display."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What is the difference between SAT and an operational test?",
+  "back": "SAT checks the installed system against its specification. The operational test shows it performs with the real process."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What is a punch list?",
+  "back": "A tracked list of open items, defects or incomplete work to be closed before acceptance."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What belongs to a category A punch item?",
+  "back": "A safety-critical or start-up blocking item that must be closed before start-up."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What are as-built drawings?",
+  "back": "Drawings updated to show the system as actually installed, including field changes."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What is integral windup?",
+  "back": "Integral accumulation while the output is saturated, causing overshoot when control resumes."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What does NAMUR NE43 set?",
+  "back": "Signal levels for failure detection: below about 3.6 mA or above about 21 mA indicates a fault."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What does the Ziegler-Nichols PID rule give for Kp?",
+  "back": "Kp = 0.6 x Ku from the closed loop test."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What is Pu in the closed loop Ziegler-Nichols method?",
+  "back": "The ultimate period, the oscillation period at the ultimate gain Ku."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "Why is a shield grounded at one end?",
+  "back": "To avoid a ground loop current that injects noise into the signal."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "How many terminators does an RS-485 bus need?",
+  "back": "Two, one at each physical end, typically 120 ohms."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What causes intermittent network loss with identical IP addresses?",
+  "back": "A duplicate IP address, where two devices compete for the same address."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What does hysteresis in a valve mean?",
+  "back": "A difference in position or response depending on the direction of approach."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What does burnout drive do?",
+  "back": "It forces a sensor input upscale or downscale when the sensor circuit opens."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What items form a typical turnover package?",
+  "back": "Manuals, as-builts, configuration backups, test records, spare parts list and training records."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "When is operator training normally done?",
+  "back": "Before start-up, so operators can run the system safely."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What is substantial completion?",
+  "back": "The point at which the system can be used as intended, with minor items still open."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What is final acceptance?",
+  "back": "Owner approval after open items and deliverables are closed."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What is a watchdog timer in a controller?",
+  "back": "A timer that raises a fault if the program scan does not finish within the set time."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What is a rollback plan?",
+  "back": "A prepared way to return to the old system if cutover fails."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What is a critical spare?",
+  "back": "A part whose failure causes serious loss and has a long lead time, so it is stocked."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "Why change default passwords at handover?",
+  "back": "So the owner controls access and the system is not exposed through known credentials."
+ },
+ {
+  "domain": "dep_operational_turnover",
+  "front": "What is the purpose of a lessons learned review?",
+  "back": "To record findings and actions that improve standards, templates and future projects."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What is the formula for inherent availability?",
+  "back": "MTBF divided by (MTBF plus MTTR). Example: 900 h and 100 h gives 90 percent."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What does MTTR measure?",
+  "back": "Mean time to repair: the average time from failure to restored service, found by dividing total repair time by the number of repairs."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What is the purpose of recording as-found and as-left calibration values?",
+  "back": "As-found shows drift since the last check and supports interval decisions. As-left proves the instrument was returned within tolerance."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "Who sets the proof test interval of a safety instrumented function?",
+  "back": "The SIL verification calculation and the device safety manual set it. Operations must follow it and record each test."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What is a bypass management procedure?",
+  "back": "A controlled process to authorize, time limit, record and compensate for a temporary defeat of a safety function, then restore it."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "Name the three inspection grades in IEC 60079-17.",
+  "back": "Visual, close and detailed inspection, with depth increasing in that order."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What is thermography used for in periodic inspection?",
+  "back": "Infrared imaging of energized equipment under load to find hot spots from loose or degrading connections before they fail."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "Why clean and scope fiber connectors before mating?",
+  "back": "Dirt on the end face is a leading cause of signal loss and damage, so connectors are inspected and cleaned with approved tools first."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What does a fall-of-potential test measure?",
+  "back": "The resistance to earth of a ground electrode or grounding system."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What is first line support in a support model?",
+  "back": "The first contact point that logs, triages and resolves known simple issues using scripts and a knowledge base before escalating."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What is the difference between response time and resolution time in an SLA?",
+  "back": "Response time is how fast the ticket is acknowledged and worked on. Resolution time is how fast service is restored."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What is problem management?",
+  "back": "A process that finds and removes the underlying cause of repeated incidents instead of just restoring service each time."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What should a secure remote support session include?",
+  "back": "Authentication, approval for a limited time, access through a DMZ jump host or similar control point, and logging of the session."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What is an escalation matrix?",
+  "back": "A defined list of who to contact at each level and how soon, so unresolved issues reach the right expertise in time."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What is first contact resolution rate?",
+  "back": "The share of requests resolved by the first person who handles them. For example, 72 of 90 calls is 80 percent."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What are the three levels of training needs analysis?",
+  "back": "Organizational (what the business needs), task (what the job requires), and person (who has gaps)."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What are the four Kirkpatrick levels?",
+  "back": "Reaction, learning, behavior and results."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "Which Kirkpatrick level is measured by observing on-the-job performance weeks after training?",
+  "back": "Level 3, behavior."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What is an operator training simulator?",
+  "back": "A process model used to practice normal and abnormal operation and emergency response without risk to the real plant."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "How often does OSHA PSM require refresher training for operators?",
+  "back": "At least every three years (29 CFR 1910.119)."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "How often must PSM operating procedures be certified as current?",
+  "back": "Annually."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What training check belongs in a pre-startup safety review?",
+  "back": "Confirmation that training of each employee affected by a changed process has been completed before startup."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What should a training record show?",
+  "back": "Who was trained, when, on what content, by whom, and how understanding was verified."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What is a competency matrix?",
+  "back": "A table mapping people to required skills and levels, used to plan training and shift coverage."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What belongs in safe operation training for control system personnel?",
+  "back": "Lockout and tagout, permit to work, bypass rules, alarm response and emergency shutdown actions."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What belongs in secure operation training for operators?",
+  "back": "Recognizing phishing, handling removable media, protecting credentials, and reporting suspected incidents."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What does NFPA 70E training address?",
+  "back": "Recognizing and avoiding electrical hazards, including shock and arc flash, and using the correct protective equipment for qualified persons."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "What is the purpose of an emergency shutdown drill?",
+  "back": "To test that people know their roles, that procedures and communication work, and that the system responds as designed."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "Why must an inspection checklist have pass or fail criteria?",
+  "back": "So different inspectors reach the same result and findings can be classified and tracked."
+ },
+ {
+  "domain": "om_inspection_support_training",
+  "front": "Why classify inspection findings as critical, major or minor?",
+  "back": "To set risk based due dates so serious items are corrected first and follow up can be tracked."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Formula for inherent availability",
+  "back": "Availability = MTBF / (MTBF + MTTR)."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "OEE formula",
+  "back": "OEE = Availability x Performance x Quality, each expressed as a fraction."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Availability of two components in series",
+  "back": "The product of their availabilities, so the result is lower than either one."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Availability of two redundant components in parallel",
+  "back": "1 minus the product of their unavailabilities, for example 1 - 0.05 x 0.05 = 0.9975 for two 95 percent units."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Reliability of a part with constant failure rate",
+  "back": "R(t) = e^(-t/MTBF), the exponential model used in the useful life region."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "MTBF versus MTTF",
+  "back": "MTBF applies to repairable items and is total operating time divided by failures. MTTF applies to items that are replaced, not repaired."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Annual hours used for availability calculations",
+  "back": "8,760 hours in a non-leap year, so 99 percent availability allows 87.6 hours of downtime."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "ISA-18.2 alarm flood",
+  "back": "More than 10 new alarms in 10 minutes for one operator."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Stale alarm",
+  "back": "An alarm that stays active for longer than a set period, commonly 24 hours."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Chattering alarm",
+  "back": "An alarm that repeats three or more times in a minute, usually from noise near the limit."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Typical fixes for chattering alarms",
+  "back": "Deadband, on-delay timer or signal filtering, applied after checking the cause."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Target alarm priority split often used as an example",
+  "back": "Roughly 5 percent high, 15 percent medium and 80 percent low priority."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Guideline average alarm load per operator",
+  "back": "About 6 alarms per hour, or about one per 10 minutes, for a manageable steady-state load."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Four NAMUR NE107 device status signals",
+  "back": "Failure, Function check, Out of specification and Maintenance required."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Service factor of a control loop",
+  "back": "The share of time a loop stays in its intended automatic mode. Low values suggest operators distrust the loop."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Signature of valve stiction",
+  "back": "A sawtooth controller output with a flattened, square-like process variable, caused by stick-slip in the valve."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "IAE",
+  "back": "Integral of absolute error, a loop performance measure where a lower value for the same disturbance means better control."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Pareto principle in improvement work",
+  "back": "A small number of causes, such as bad actor tags, produce most of the effect, so fix those first."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Leading versus lagging indicator",
+  "back": "Leading indicators measure effort that should prevent problems, such as PM on-time rate. Lagging indicators report results, such as downtime hours."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "PDCA cycle",
+  "back": "Plan, Do, Check, Act: pilot a change, measure the result, then standardize or adjust it."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "DMAIC phases",
+  "back": "Define, Measure, Analyze, Improve and Control."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Predictive maintenance",
+  "back": "Maintenance triggered by measured condition and trends, such as vibration, oil analysis or thermography."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Vibration peak at 1x running speed",
+  "back": "Usually indicates rotor imbalance. A strong 2x component often points to misalignment."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "5 whys",
+  "back": "A root cause method that asks why repeatedly to move from the symptom toward a cause that can be fixed."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "FMEA risk priority number",
+  "back": "RPN = Severity x Occurrence x Detection, each usually rated on a 10 point scale."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Weibull shape factor meaning",
+  "back": "Below 1 is early failure, about 1 is random failure, above 1 is wear-out."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Bathtub curve regions",
+  "back": "Infant mortality with falling failure rate, useful life with a flat rate, and wear-out with a rising rate."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Why track bypasses of safety functions",
+  "back": "Active bypasses and their duration show degraded protection and need review and approval."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Why synchronize clocks across control network devices",
+  "back": "So log events from different devices can be correlated into one reliable sequence."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Common cause of rising switch port error counters",
+  "back": "A damaged cable, poor connector or duplex mismatch on that link."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Value of a baseline in improvement projects",
+  "back": "It is the starting measurement that lets the team show how much a change improved results."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "PM compliance",
+  "back": "Completed preventive tasks on time divided by scheduled tasks, shown as a percentage."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Cpk meaning",
+  "back": "Process capability index that accounts for centering, the smaller of (USL - mean)/3 sigma and (mean - LSL)/3 sigma."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Why review near misses",
+  "back": "They are leading indicators that reveal weaknesses before they cause harm."
+ },
+ {
+  "domain": "om_monitoring_improvement",
+  "front": "Post-implementation review",
+  "back": "A later check that the benefits lasted and that procedures, drawings and training were updated."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "MTBF",
+  "back": "Mean time between failures: the average operating time between failures of a repairable item."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "MTTR",
+  "back": "Mean time to repair: average time to diagnose, repair and return an item to service."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Inherent availability formula",
+  "back": "MTBF divided by (MTBF + MTTR)."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "OEE",
+  "back": "Overall equipment effectiveness: availability x performance x quality."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Preventive vs predictive maintenance",
+  "back": "Preventive follows a fixed time or usage interval. Predictive acts on measured condition trends."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Run-to-failure strategy",
+  "back": "Deliberately letting an item fail before repair. Suited to low-cost, non-critical, easily replaced items."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "RPO",
+  "back": "Recovery point objective: the maximum acceptable data loss, measured in time."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "RTO",
+  "back": "Recovery time objective: how quickly a system must be restored after an outage."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "3-2-1 backup guideline",
+  "back": "Three copies, on two media types, with one copy offsite."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Why test-restore backups?",
+  "back": "Only a restore proves a backup is complete and usable."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Backup before patching",
+  "back": "Take a backup first so there is a known good state to return to."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Typical patch workflow for a control system",
+  "back": "Check vendor qualification, test on a nonproduction system, back up, deploy in a planned window."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Compensating control for an unpatchable asset",
+  "back": "Segmentation, strict firewall rules and application allow-listing to reduce exposure."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "When is MOC triggered?",
+  "back": "For any change that is not a replacement in kind, including temporary changes and changes to settings, software or firewall rules."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Replacement in kind",
+  "back": "A replacement with the same design, function and specification as the original."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Order of MOC steps",
+  "back": "Request, technical and hazard review, approval, implementation, documentation update and training, close-out."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Pre-startup review in MOC",
+  "back": "A check that the change is built as designed and that records and training are complete before use."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Temporary change requirements",
+  "back": "A defined end date, an owner, risk assessment and compensating measures."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Emergency change handling",
+  "back": "Implement under expedited authority, then document and review promptly afterward."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Documents updated after a control change",
+  "back": "P&IDs, loop diagrams, control narratives, procedures and alarm lists."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Reorder point formula",
+  "back": "Usage during lead time plus safety stock."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Criticality-based spares",
+  "back": "Stock decisions weigh failure consequence, lead time and likelihood."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Obsolescence response",
+  "back": "Lifecycle assessment, last-time buy of spares and a planned migration path."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Response time vs resolution time in an SLA",
+  "back": "Response time is when the vendor engages. Resolution time is when the fault is fixed."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Source code escrow",
+  "back": "A third party holds source code so the customer can maintain it if the vendor fails."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "License register",
+  "back": "A list of licenses with owners, expiry dates and renewal lead times, to avoid lapses."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "As-found and as-left data",
+  "back": "Instrument readings before and after adjustment during calibration."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Effect of overdue SIS proof test",
+  "back": "Undetected dangerous failures accumulate, raising PFDavg above the design value."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "CMMS",
+  "back": "Computerized maintenance management system for work orders, schedules, spares and asset history."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Series availability",
+  "back": "Product of component availabilities, so it is lower than any single component."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Parallel (redundant) availability",
+  "back": "1 minus the product of the unavailabilities of the units."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Bathtub curve",
+  "back": "Failure rate is high early on, low and random in useful life, and rising at wear-out."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Reliability-centered maintenance",
+  "back": "Chooses maintenance tasks from functions, failure modes and consequences."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Cold, warm and hot DR sites",
+  "back": "Cold is space only, warm has equipment needing data restore, hot mirrors operation continuously."
+ },
+ {
+  "domain": "om_maintenance_moc",
+  "front": "Remote vendor access controls",
+  "back": "Time-limited access through a monitored jump host with multifactor authentication and logging."
+ }
+]
